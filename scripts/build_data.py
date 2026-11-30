@@ -186,26 +186,39 @@ print("Fundorte verortet:", sum(1 for i in items if i.get("xy")), "von", len(ite
 # Fotos der aktuellen Fundtiere auf die eigene Seite kopieren (so lädt das Handy nichts von fremden Servern); alte Fotos löschen
 foto_dir = os.path.join(os.path.dirname(out), "..", "docs", "fundfotos")
 os.makedirs(foto_dir, exist_ok=True)
-keep, foto_fail = set(), 0
+keep, foto_fail, foto_neu = set(), 0, 0
+import subprocess, time as _time
+_t0 = _time.time()
 for it_ in items:
     if not it_.get("img") or not it_.get("id"):
         continue
     fn = re.sub(r"[^0-9A-Za-z_-]", "", it_["id"]) + ".jpg"
     fp_ = os.path.join(foto_dir, fn)
-    if not os.path.exists(fp_) and foto_fail < 3:
+    # Jedes fehlende Foto einzeln versuchen (früher: nach 3 Fehlern Schluss für alle), höchstens 4 Minuten insgesamt.
+    # Geladen wird mit curl wie die übrigen Daten (funktioniert auf GitHub zuverlässig).
+    if not os.path.exists(fp_) and _time.time() - _t0 < 240:
+        tmp = fp_ + ".tmp"
         try:
-            with urllib.request.urlopen(urllib.request.Request("https://www.wien.gv.at" + it_["img"], headers={"User-Agent": "wien-datenkarte"}), timeout=15) as r:
-                data = r.read()
+            subprocess.run(["curl", "-fsS", "--retry", "2", "--retry-delay", "3", "-m", "20", "-A",
+                            "Mozilla/5.0 (compatible; wien-datenkarte; +https://app.wien-live-daten.puhl.ch)",
+                            "-o", tmp, "https://www.wien.gv.at" + it_["img"]], check=True, capture_output=True, text=True)
+            data = open(tmp, "rb").read()
             if data[:2] == b"\xff\xd8":
-                open(fp_, "wb").write(data)
-        except Exception:
-            foto_fail += 1
+                os.replace(tmp, fp_); foto_neu += 1
+            else:
+                foto_fail += 1; print("Fundtier-Foto kein JPEG:", it_["id"], data[:40])
+        except subprocess.CalledProcessError as e:
+            foto_fail += 1; print("Fundtier-Foto nicht geladen:", it_["id"], (e.stderr or "").strip()[:120])
+        except Exception as e:
+            foto_fail += 1; print("Fundtier-Foto Fehler:", it_["id"], e)
+        finally:
+            if os.path.exists(tmp): os.remove(tmp)
     if os.path.exists(fp_):
         it_["foto"] = "fundfotos/" + fn; keep.add(fn)
 for fn in os.listdir(foto_dir):
     if fn not in keep:
         os.remove(os.path.join(foto_dir, fn))
-print("Fundtier-Fotos:", len(keep))
+print("Fundtier-Fotos:", len(keep), "| neu:", foto_neu, "| Fehler:", foto_fail)
 
 fund_stale = False
 if not items and archive:
