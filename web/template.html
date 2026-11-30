@@ -91,6 +91,7 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,44px);lin
 .nxcd{font:600 14px var(--mono);text-align:right;white-space:nowrap}
 .nx1,.nxto small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nx1 .nxacc,.nx1 .nxcool{margin-right:5px}
+.nxrow[data-nxl]{cursor:pointer}.nxrow.nxdim{opacity:.4}.nxrow.nxsel{background:color-mix(in srgb,var(--ink) 7%,transparent)}.nxrow.nxsel .nxline{outline:2px solid var(--ink);outline-offset:1px}
 .nxline{color:#fff;font:700 13px var(--body);text-align:center;border-radius:4px;padding:2px 0}
 .nxto{display:flex;flex-direction:column;line-height:1.25}
 .nxto small{color:var(--muted);font-size:12px}
@@ -431,7 +432,7 @@ svg.vin text.vl{font:600 13px var(--body);fill:#3a2e08;pointer-events:none}
 
 <script>
 /* App-Version – muss mit docs/version.json und dem Cache-Namen in docs/sw.js übereinstimmen (prüft der Ablauf „1 · Testversion hochladen“) */
-const VERSION="1.4.7";
+const VERSION="1.4.8";
 /* Testversion (beta.…) erkennbar machen */
 const IST_TEST=/^(beta|test)[.-]/.test(location.hostname)||/-(beta|test)\./.test(location.hostname);
 /* Play-Store-App: Start-URL /?quelle=play (ab App-Paket 1.3.x) oder Aufruf aus der Android-App */
@@ -1228,7 +1229,10 @@ const lineCol=(n,ty)=>{ const m=/^U(\d)$/.exec(n); return m?UCOL[m[1]]:ty==="ptT
 function showNextChip(){ const c=document.getElementById("layer-next"); if(c) c.hidden=false; }
 /* die 3 nächstgelegenen Haltestellen (gleichnamige Haltepunkte, z. B. beide Bahnsteige, zählen als eine) */
 let nxCount=3; const NX_PER_LINE=2;
-const nxName = n => String(n||"").replace(/\s+/g," ").trim();
+/* Puffer für die Wiener Linien: Abfahrten um x Minuten früher anzeigen (Öffis kommen oft zu früh), Standard 1 */
+function wlPuffer(){ let v=null; try{ v=localStorage.getItem("wlpuffer"); }catch(e){} const n=v==null?1:+v; return n>=0&&n<=10?n:1; }
+function pufferZeit(hhmm,p){ if(!p||!/^\d\d:\d\d$/.test(hhmm)) return hhmm; let m=(+hhmm.slice(0,2))*60+(+hhmm.slice(3))-p; m=(m+1440)%1440; return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0"); }
+const nxName = n => String(n||"").replace(/\s+/g," ").trim().replace(/\s*\(U\)$/,"").replace(/\s+U$/,"").replace(/^U\s+(?=\S)/,"").trim();
 const NX_COL=["#e8590c","#2f9e44","#9c36b5","#1098ad","#c2255c","#a07850","#5c7cfa"];
 function nearStops(){
   if(!HS||!me) return [];
@@ -1266,8 +1270,8 @@ async function loadDepartures(force){
       const ls0=m.locationStop.properties; if(ls0.attributes&&ls0.attributes.rbl!=null&&(m.lines||[]).length) NX.active.add(String(ls0.attributes.rbl));
       const ls=m.locationStop.properties, g=st.find(x=>x.name===nxName(ls.title))||{d:null};
       (m.lines||[]).forEach(l=>(l.departures&&l.departures.departure||[]).slice(0,NX_PER_LINE).forEach(dp=>{
-        const t=dp.departureTime||{}, cd=t.countdown; if(cd==null) return;
-        const v=dp.vehicle||{}; deps.push({acc:v.barrierFree===true||(v.barrierFree==null&&l.barrierFree===true),cool:v.cooling===true,cd,real:!!t.timeReal,time:(t.timeReal||t.timePlanned||"").slice(11,16),line:l.name,to:l.towards,type:l.type,stop:nxName(ls.title),d:g.d});
+        const t=dp.departureTime||{}, P=wlPuffer(); if(t.countdown==null) return; const cd=Math.max(0,t.countdown-P);
+        const v=dp.vehicle||{}; deps.push({acc:v.barrierFree===true||(v.barrierFree==null&&l.barrierFree===true),cool:v.cooling===true,cd,real:!!t.timeReal,time:pufferZeit((t.timeReal||t.timePlanned||"").slice(11,16),P),line:l.name,to:l.towards,type:l.type,stop:nxName(ls.title),d:g.d});
       }));
     });
     /* je Haltestelle, Linie und Richtung nur die nächsten 2 Abfahrten */
@@ -1277,7 +1281,16 @@ async function loadDepartures(force){
   }catch(e){ NX.err="Abfahrten konnten gerade nicht geladen werden."; }
   NX.loading=false; NX.last=Date.now(); if(layer.id==="next") render();
 }
-let nxStop=null, nxGeoTried=false, nxAll=false, nxPrevLayer=null;
+let nxStop=null, nxGeoTried=false, nxAll=false, nxPrevLayer=null, nxLine=null, NXC={};
+/* eigene Farbe je Linie: U-Bahn und Straßenbahn wie bei den Wiener Linien, Busse in unterscheidbaren Blau-/Türkistönen */
+const NX_BUS=["#1c5fd6","#0b8fb3","#4b3fbf","#2a9d8f","#5c8df6","#123d8c","#7048e8","#0c6e6e"], NX_NIGHT=["#1a2a6c","#3d2f8f","#24508f"];
+function nxColors(){ const m={}, bi={b:0,n:0};
+  [...new Map(NX.deps.map(d=>[d.line,d.type])).entries()].sort((a,b)=>a[0].localeCompare(b[0],"de",{numeric:true})).forEach(([l,ty])=>{
+    if(/^N/.test(l)) m[l]=NX_NIGHT[bi.n++%NX_NIGHT.length];
+    else if(ty&&ty.startsWith("ptBus")||/^\d+[AB]$/.test(l)) m[l]=NX_BUS[bi.b++%NX_BUS.length];
+    else m[l]=lineCol(l,ty); });
+  return m; }
+const nxCol=(l,ty)=>NXC[l]||lineCol(l,ty);
 /* Linienverläufe der hier abfahrenden Linien (Stadt Wien, OEFFLINIENOGD), nur bei „Nächstes Öffi“ geladen */
 let LINES=null, LINES_LOADING=false;
 const NX_GRP={ptTram:"tram",ptMetro:"metro",ptBusCity:"bus",ptBusNight:"night",ptTramWLB:"wlb"};
@@ -1295,17 +1308,18 @@ function nxRoutes(u){
   if(!LINES){ if(!LINES_LOADING){ LINES_LOADING=true; fetch("linien.json").then(r=>r.json()).then(d=>{ LINES=d; if(layer.id==="next") render(); }).catch(()=>{}); } return ""; }
   const seen=new Map();
   NX.deps.filter(d=>!nxStop||d.stop===nxStop).forEach(d=>{ const g=NX_GRP[d.type]||(/^U\d$/.test(d.line)?"metro":/^N/.test(d.line)?"night":/^\d+[AB]$/.test(d.line)?"bus":"tram"), k=g+":"+d.line;
-    if(!seen.has(k)&&LINES.lines[k]) seen.set(k,lineCol(d.line,d.type)); });
+    if(!seen.has(k)&&LINES.lines[k]) seen.set(k,nxCol(d.line,d.type)); });
   /* gleicher Abschnitt mehrerer Linien: nebeneinander statt übereinander ist zu aufwendig – leicht versetzte Breite */
   let out="", labs=""; const vw=W/zoom.k, [mx,my]=px([me.lon,me.lat]), used=[];
-  [...seen].forEach(([k,col],i)=>{ const w=(seen.size>1?5.5-Math.min(i,4)*0.9:4.5)*u;
+  [...seen].forEach(([k,col],i)=>{ const ln=k.split(":")[1], sel=nxLine===ln, dim=nxLine&&!sel, w=(sel?8:dim?2.5:(seen.size>1?5.5-Math.min(i,4)*0.9:4.5))*u, op=sel?.95:dim?.18:.55;
     let best=null, bd=-1;
     out+=LINES.lines[k].map(si=>{ const P=LINES.seg[si].map(c=>px(c));
       P.forEach(([x,y])=>{ const d=Math.hypot(x-mx,y-my); if(d<vw*.42&&d>bd&&!used.some(([ux,uy])=>Math.hypot(ux-x,uy-y)<vw*.08)){ bd=d; best=[x,y]; } });
-      return `<path d="M${P.map(q=>q.map(v=>v.toFixed(1)).join(",")).join("L")}" style="fill:none;stroke:${col};stroke-width:${w.toFixed(2)};stroke-linecap:round;stroke-linejoin:round;opacity:.55;pointer-events:none"></path>`; }).join("");
+      const dd=`M${P.map(q=>q.map(v=>v.toFixed(1)).join(",")).join("L")}`;
+      return `<path d="${dd}" style="fill:none;stroke:${col};stroke-width:${w.toFixed(2)};stroke-linecap:round;stroke-linejoin:round;opacity:${op};pointer-events:none"></path><path data-nxl="${esc(ln)}" d="${dd}" style="fill:none;stroke:transparent;stroke-width:${(16*u).toFixed(2)};pointer-events:stroke;cursor:pointer"></path>`; }).join("");
     /* Liniennummer am Rand des Ausschnitts, damit man die Verläufe unterscheiden kann */
     if(best){ used.push(best); const nm=k.split(":")[1], bw=(nm.length*7+10)*u, bh=15*u;
-      labs+=`<g style="pointer-events:none"><rect x="${(best[0]-bw/2).toFixed(2)}" y="${(best[1]-bh/2).toFixed(2)}" width="${bw.toFixed(2)}" height="${bh.toFixed(2)}" rx="${(3*u).toFixed(2)}" style="fill:${col};stroke:#fff;stroke-width:${(1.2*u).toFixed(2)}"></rect><text x="${best[0].toFixed(2)}" y="${(best[1]+4*u).toFixed(2)}" text-anchor="middle" style="font:700 ${(11*u).toFixed(3)}px var(--body);fill:#fff;stroke:none">${esc(nm)}</text></g>`; } });
+      labs+=`<g data-nxl="${esc(nm)}" style="pointer-events:all;cursor:pointer;opacity:${dim?.35:1}"><rect x="${(best[0]-bw/2).toFixed(2)}" y="${(best[1]-bh/2).toFixed(2)}" width="${bw.toFixed(2)}" height="${bh.toFixed(2)}" rx="${(3*u).toFixed(2)}" style="fill:${col};stroke:#fff;stroke-width:${(1.2*u).toFixed(2)}"></rect><text x="${best[0].toFixed(2)}" y="${(best[1]+4*u).toFixed(2)}" text-anchor="middle" style="font:700 ${(11*u).toFixed(3)}px var(--body);fill:#fff;stroke:none">${esc(nm)}</text></g>`; } });
   return out+labs;
 }
 function renderNext(bg){
@@ -1338,6 +1352,7 @@ function renderNext(bg){
   const u=mapUnitsPerPx(), r=6*u;
   overlay.removeAttribute("fill"); overlay.removeAttribute("stroke");
   const gcol=Object.fromEntries(groups.map(g=>[g.name,g.col]));
+  NXC=nxColors(); if(nxLine&&!NX.deps.some(d=>d.line===nxLine)) nxLine=null;
   overlay.innerHTML=nxRoutes(u)+st.map(s=>{ const [x,y]=px([s.lon,s.lat]); const on=nxStop===s.name; return `<circle data-nx="${esc(s.name)}" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${(on?r*1.3:r).toFixed(3)}" style="fill:${gcol[s.name]||"#6e7d7a"};stroke:${on?"var(--ink)":"#fff"};stroke-width:${(2*u).toFixed(3)};pointer-events:all;cursor:pointer"><title>${esc(s.name)}</title></circle>`; }).join("")
     +(()=>{ const bx0=zoom.cx-W/zoom.k/2, by0=zoom.cy-H/zoom.k/2, boxes=[[bx0,by0,bx0+52*u,by0+52*u]]; /* Platz für den Aktualisieren-Knopf */ return groups.map(g=>{ const xs=g.pts.map(s=>px([s.lon,s.lat])), x0=Math.min(...xs.map(p=>p[0])), x1=Math.max(...xs.map(p=>p[0])), yc=xs.reduce((a,p)=>a+p[1],0)/xs.length;
       /* Beschriftung rechts, sonst darunter, darüber oder links – je nachdem, wo sie keine andere überdeckt */
@@ -1353,10 +1368,10 @@ function renderNext(bg){
   const dirs={}; NX.deps.forEach(d=>{ (dirs[d.line]=dirs[d.line]||new Set()).add(d.to); });
   const dirIdx=d=>[...dirs[d.line]].sort((a,b)=>a.localeCompare(b,"de")).indexOf(d.to);
   const cdTxt=d=>{ if(d.cd<=0) return "jetzt"+(d.real?"":"*"); const s=d.cd+" min"+(d.real?"":"*"); return s.length>6?d.cd+" m"+(d.real?"":"*"):s; };
-  const row=d=>{ const c=lineCol(d.line,d.type), i=dirIdx(d), gc=gcol[d.stop]||"#6e7d7a";
-    return `<li class="nxrow" style="border-left:4px solid ${gc}"><span class="nxcd">${cdTxt(d)}</span><span class="nxl"><b class="nxtri" style="color:${c}">${i===0?"◀":""}</b><span class="nxline" style="background:${c}">${esc(d.line)}</span><b class="nxtri" style="color:${c}">${i===1?"▶":""}</b></span><span class="nxto"><span class="nx1"><i class="nxdot" style="background:${gc}"></i>${d.acc?`<span class="nxacc" title="barrierefrei (Rollstuhl)">♿</span>`:""}${d.cool?`<span class="nxcool" title="klimatisiert">❄</span>`:""}${esc(d.to)}</span><small>${esc(d.stop)}${d.d!=null?" · "+fmtDist(d.d):""}${d.time?" · "+d.time:""}</small></span></li>`; };
+  const row=d=>{ const c=nxCol(d.line,d.type), i=dirIdx(d), gc=gcol[d.stop]||"#6e7d7a";
+    return `<li class="nxrow${nxLine?(nxLine===d.line?" nxsel":" nxdim"):""}" data-nxl="${esc(d.line)}" style="border-left:4px solid ${gc}"><span class="nxcd">${cdTxt(d)}</span><span class="nxl"><b class="nxtri" style="color:${c}">${i===0?"◀":""}</b><span class="nxline" style="background:${c}">${esc(d.line)}</span><b class="nxtri" style="color:${c}">${i===1?"▶":""}</b></span><span class="nxto"><span class="nx1"><i class="nxdot" style="background:${gc}"></i>${d.acc?`<span class="nxacc" title="barrierefrei (Rollstuhl)">♿</span>`:""}${d.cool?`<span class="nxcool" title="klimatisiert">❄</span>`:""}${esc(d.to)}</span><small>${esc(d.stop)}${groups.some(g=>g.name===d.stop&&g.u)?" (U)":""}${d.d!=null?" · "+fmtDist(d.d):""}${d.time?" · "+d.time:""}</small></span></li>`; };
   const showAll=nxAll||!!nxStop, shown=showAll?deps:deps.slice(0,3);
-  box.innerHTML=`<div class="nxbox"><p class="note" style="margin:2px 0 8px;font-size:12px">Die Karte zeigt nur die nächste Abfahrt pro Linie, unabhängig von der Richtung. Details zur Station durch Anklicken.</p>
+  box.innerHTML=`<div class="nxbox"><p class="note" style="margin:2px 0 8px;font-size:12px">Die Karte zeigt nur die nächste Abfahrt pro Linie, unabhängig von der Richtung. Details zur Station durch Anklicken. Linie auf der Karte oder in der Liste antippen, um ihren Verlauf hervorzuheben.${wlPuffer()?` Zeiten ${wlPuffer()} min früher (Puffer, änderbar in den Einstellungen).`:""}</p>
     <h3 style="margin:6px 0 2px">Nächste Abfahrten</h3>
     ${NX.err?`<p class="note">${NX.err}</p>`:""}
     ${groups.length?`<div class="nxstops">${groups.map(g=>`<button class="sub" data-nxs="${esc(g.name)}" aria-pressed="${nxStop===g.name}" style="--pc:${g.col}"><i class="nxdot" style="background:${g.col}"></i>${esc(g.name)}${g.u?" (U)":""} <small>${fmtDist(g.d)}</small></button>`).join("")}<button class="wien" id="nxmore">${nxCount===3?"3 weitere anzeigen":"weniger anzeigen"}</button></div>`:`<p class="note">Keine Haltestelle in der Nähe.</p>`}
@@ -1365,6 +1380,7 @@ function renderNext(bg){
   const all=document.getElementById("nxall"); if(all) all.onclick=()=>{ nxAll=!nxAll; render(); if(!nxAll) document.getElementById("mappick").scrollIntoView({block:"nearest",behavior:"smooth"}); };
   const more=document.getElementById("nxmore"); if(more) more.onclick=()=>{ nxCount=nxCount===3?6:3; nxStop=null; NX.zoomed=false; NX.key=""; NX.active=null; NX.stops=[]; loadDepartures(true); render(); };
   box.querySelectorAll("[data-nxs]").forEach(b=>b.onclick=()=>{ nxStop=nxStop===b.dataset.nxs?null:b.dataset.nxs; render(); });
+  box.querySelectorAll("li[data-nxl]").forEach(li=>li.onclick=()=>{ nxLine=nxLine===li.dataset.nxl?null:li.dataset.nxl; render(); });
 }
 /* Play-App: Android-Freigabe über eine kleine App-Seite holen (fragt nach oder öffnet die App-Einstellungen) */
 const STANDORT_INTENT="intent://standort#Intent;scheme=wienlive;package=ch.puhl.wienaktuell;end";
@@ -1386,6 +1402,7 @@ function nxNoGeo(extra,code){ const el=document.getElementById("nxmsg"); if(!el|
   el.innerHTML=txt+` <br><button type="button" class="nxgeo">📍 Standort freigeben</button>`;
   el.querySelector(".nxgeo").addEventListener("click",()=>{ el.textContent="Standort wird ermittelt …"; nxGeoTried=false; render(); });
 }
+svg.addEventListener("click",e=>{ const ln=e.target.closest&&e.target.closest("[data-nxl]"); if(ln&&layer.id==="next"){ e.stopPropagation(); nxLine=nxLine===ln.dataset.nxl?null:ln.dataset.nxl; render(); return; } });
 svg.addEventListener("click",e=>{ const el=e.target.closest&&e.target.closest("[data-nx]"); if(!el||layer.id!=="next") return; e.stopPropagation(); nxStop=nxStop===el.dataset.nx?null:el.dataset.nx; render();
   document.getElementById("mappick").scrollIntoView({block:"nearest",behavior:"smooth"}); },true);
 setInterval(()=>{ if(layer.id==="next"&&!document.hidden) loadDepartures(false); },10000);
@@ -1704,6 +1721,9 @@ function renderInfo(){
   <h3>Darstellung</h3>
   <div class="themesw" role="group" aria-label="Darstellung">${[["auto","Auto"],["light","Hell"],["dark","Dunkel"]].map(([v,l])=>`<button data-th="${v}" aria-pressed="${curTheme()===v}">${l}</button>`).join("")}</div>
   <p class="note">Auto folgt der Einstellung deines Geräts.</p>
+  <h3>Puffer für Wiener Linien</h3>
+  <div class="themesw" role="group" aria-label="Puffer für Wiener Linien" id="pufferbox">${[0,1,2,3,5].map(v=>`<button data-puffer="${v}" aria-pressed="${wlPuffer()===v}">${v} min</button>`).join("")}</div>
+  <p class="note">Oft kommen die Öffis zu früh. Das ist ärgerlich. Daher kannst du hier die Echtzeitanzeige um einen beliebigen Wert nach vorne verlegen (z. B. 12:01 statt 12:02). Standard ist 1 Minute.</p>
   <h3>Startansicht</h3>
   <div id="svbox">${startViewHtml()}</div>
   <h3>App installieren</h3>
@@ -1827,7 +1847,9 @@ function applyTheme(v){
   try{ v&&v!=="auto"?localStorage.setItem("theme",v):localStorage.removeItem("theme"); }catch(e){}
 }
 function curTheme(){ let v=null; try{ v=localStorage.getItem("theme"); }catch(e){} return v==="light"||v==="dark"?v:"auto"; }
-document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closest(".themesw button"); if(b) applyTheme(b.dataset.th); });
+document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closest(".themesw button"); if(!b) return;
+  if(b.dataset.puffer!=null){ try{ localStorage.setItem("wlpuffer",b.dataset.puffer); }catch(e){} b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b))); NX.key=""; NX.last=0; return; }
+  if(b.dataset.th) applyTheme(b.dataset.th); });
 (()=>{ let v=null; try{ v=localStorage.getItem("theme"); }catch(e){} applyTheme(v||"auto"); })();
 document.getElementById("credit-foot").innerHTML=creditHtml();
 const pointers=new Map(); let drag=null, moved=false, tileTimer=null;
