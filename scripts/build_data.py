@@ -196,10 +196,10 @@ for it_ in items:
     fp_ = os.path.join(foto_dir, fn)
     # Jedes fehlende Foto einzeln versuchen (früher: nach 3 Fehlern Schluss für alle), höchstens 4 Minuten insgesamt.
     # Geladen wird mit curl wie die übrigen Daten (funktioniert auf GitHub zuverlässig).
-    if not os.path.exists(fp_) and _time.time() - _t0 < 240:
+    if not os.path.exists(fp_) and _time.time() - _t0 < 60:
         tmp = fp_ + ".tmp"
         try:
-            subprocess.run(["curl", "-fsS", "--retry", "2", "--retry-delay", "3", "-m", "20", "-A",
+            subprocess.run(["curl", "-fsS", "--connect-timeout", "8", "-m", "15", "-A",
                             "Mozilla/5.0 (compatible; wien-datenkarte; +https://app.wien-live-daten.puhl.ch)",
                             "-o", tmp, "https://www.wien.gv.at" + it_["img"]], check=True, capture_output=True, text=True)
             data = open(tmp, "rb").read()
@@ -215,6 +215,10 @@ for it_ in items:
             if os.path.exists(tmp): os.remove(tmp)
     if os.path.exists(fp_):
         it_["foto"] = "fundfotos/" + fn; keep.add(fn)
+    else:
+        # Nicht ladbar (GitHub erreicht den Bildserver nicht): Foto über den eigenen Server (fundfoto.php) holen
+        mb = re.search(r"/Thumbnail/(\d+)$", it_["img"])
+        if mb: it_["foto"] = "fundfoto.php?b=" + mb.group(1)
 for fn in os.listdir(foto_dir):
     if fn not in keep:
         os.remove(os.path.join(foto_dir, fn))

@@ -47,6 +47,7 @@ jobs:
             **/.git*/**
             CNAME
             .nojekyll
+            fundfotos-cache/**
 
       - name: Branch „live“ und Markierung „live-version“ setzen
         run: |
