@@ -11,6 +11,26 @@
 		
 
 <item>
+	<title>Hund</title>
+	<description>01_Hunde</description>
+	<guid isPermaLink="false">64810</guid>
+	<dc:date>2026-11-30</dc:date>
+	<vie:geburtsjahr>2016</vie:geburtsjahr>
+	<vie:geschlecht>weiblich</vie:geschlecht>
+	<vie:farbe>braun mit schwarz</vie:farbe>
+	<vie:mischling>Mischling</vie:mischling>
+	<cal:location>
+		<vcard:street-address>22., Donaustadtstra&#223;e</vcard:street-address>
+	</cal:location>
+	<cal:organizer>
+		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
+		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
+		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
+	</cal:organizer>
+		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87091" />
+</item>
+
+<item>
 	<title>Vogel</title>
 	<description>03_Andere Tiere</description>
 	<guid isPermaLink="false">64805</guid>
@@ -135,7 +155,7 @@
 	<description>02_Katzen</description>
 	<guid isPermaLink="false">64799</guid>
 	<dc:date>2026-11-29</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
+	<vie:geburtsjahr>2023</vie:geburtsjahr>
 	<vie:geschlecht>m&#228;nnlich</vie:geschlecht>
 	<vie:farbe>braun getigert</vie:farbe>
 	<vie:mischling></vie:mischling>
@@ -155,8 +175,8 @@
 	<description>02_Katzen</description>
 	<guid isPermaLink="false">64796</guid>
 	<dc:date>2026-11-28</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
-	<vie:geschlecht>unbekannt</vie:geschlecht>
+	<vie:geburtsjahr>2026</vie:geburtsjahr>
+	<vie:geschlecht>weiblich</vie:geschlecht>
 	<vie:farbe>Schwarz</vie:farbe>
 	<vie:mischling></vie:mischling>
 	<cal:location>
@@ -175,7 +195,7 @@
 	<description>02_Katzen</description>
 	<guid isPermaLink="false">64798</guid>
 	<dc:date>2026-11-28</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
+	<vie:geburtsjahr>2024</vie:geburtsjahr>
 	<vie:geschlecht>weiblich</vie:geschlecht>
 	<vie:farbe>braun getigert mit wei&#223;</vie:farbe>
 	<vie:mischling></vie:mischling>
@@ -195,9 +215,9 @@
 	<description>02_Katzen</description>
 	<guid isPermaLink="false">64797</guid>
 	<dc:date>2026-11-28</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
+	<vie:geburtsjahr>2016</vie:geburtsjahr>
 	<vie:geschlecht>m&#228;nnlich</vie:geschlecht>
-	<vie:farbe>bruan getigert mit wei&#223;</vie:farbe>
+	<vie:farbe>braun getigert </vie:farbe>
 	<vie:mischling></vie:mischling>
 	<cal:location>
 		<vcard:street-address>11., Kimmerlgasse</vcard:street-address>
@@ -1588,46 +1608,6 @@
 		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
 	</cal:organizer>
 		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86437" />
-</item>
-
-<item>
-	<title>Huhn</title>
-	<description>03_Andere Tiere</description>
-	<guid isPermaLink="false">64485</guid>
-	<dc:date>2026-10-30</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
-	<vie:geschlecht>unbekannt</vie:geschlecht>
-	<vie:farbe>wei&#223;</vie:farbe>
-	<vie:mischling></vie:mischling>
-	<cal:location>
-		<vcard:street-address>14., Kinkplatz</vcard:street-address>
-	</cal:location>
-	<cal:organizer>
-		<vcard:fn>Stadt Wien | Veterin&#228;ramt und Tierschutz</vcard:fn>
-		<vcard:tel>+43 1 4000-8060</vcard:tel>
-		<vcard:email>post@ma60.wien.gv.at</vcard:email>
-	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86426" />
-</item>
-
-<item>
-	<title>Katze</title>
-	<description>02_Katzen</description>
-	<guid isPermaLink="false">64488</guid>
-	<dc:date>2026-10-30</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
-	<vie:geschlecht>weiblich</vie:geschlecht>
-	<vie:farbe></vie:farbe>
-	<vie:mischling></vie:mischling>
-	<cal:location>
-		<vcard:street-address>22., Donauinsel</vcard:street-address>
-	</cal:location>
-	<cal:organizer>
-		<vcard:fn>Stadt Wien | Veterin&#228;ramt und Tierschutz</vcard:fn>
-		<vcard:tel>+43 1 4000-8060</vcard:tel>
-		<vcard:email>post@ma60.wien.gv.at</vcard:email>
-	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86443" />
 </item>
 
 	</channel>
