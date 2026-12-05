@@ -3268,6 +3268,22 @@
 ]
 },
 {
+"id": "64820",
+"t": "Britisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-02",
+"s": "weiblich",
+"f": "grau",
+"o": "14., Moßbachergasse",
+"b": 14,
+"j": "",
+"mx": "",
+"org": "Stadt Wien | Veterinäramt und Tierschutz",
+"tel": "+43 1 4000-8060",
+"mail": "post@ma60.wien.gv.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87136"
+},
+{
 "id": "64824",
 "t": "Europäisch Kurzhaar",
 "k": "Katzen",
@@ -3286,5 +3302,21 @@
 16.36573,
 48.23462
 ]
+},
+{
+"id": "64827",
+"t": "Katze",
+"k": "Katzen",
+"d": "2026-12-03",
+"s": "männlich",
+"f": "braun getigert",
+"o": "02., KLG Wasserwiese",
+"b": 2,
+"j": "2022",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87134"
 }
 ]
