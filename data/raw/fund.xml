@@ -1350,45 +1350,5 @@
 		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86538" />
 </item>
 
-<item>
-	<title>Wasserschildkr&#246;te</title>
-	<description>03_Andere Tiere</description>
-	<guid isPermaLink="false">64558</guid>
-	<dc:date>2026-11-05</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
-	<vie:geschlecht>unbekannt</vie:geschlecht>
-	<vie:farbe></vie:farbe>
-	<vie:mischling></vie:mischling>
-	<cal:location>
-		<vcard:street-address>21., An der oberen Alten Donau</vcard:street-address>
-	</cal:location>
-	<cal:organizer>
-		<vcard:fn>Zoo Forchtenstein, 1140 Wien</vcard:fn>
-		<vcard:tel>0676/95 33 256 v. Montag - Freitag 10-14 Uhr (ausgenommen Feiertage)</vcard:tel>
-		<vcard:email>reptilienzooforchtenstein@gmail.com</vcard:email>
-	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86534" />
-</item>
-
-<item>
-	<title>Nymphensittich</title>
-	<description>03_Andere Tiere</description>
-	<guid isPermaLink="false">64555</guid>
-	<dc:date>2026-11-05</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
-	<vie:geschlecht>unbekannt</vie:geschlecht>
-	<vie:farbe>grau/gelb</vie:farbe>
-	<vie:mischling></vie:mischling>
-	<cal:location>
-		<vcard:street-address>21., Pragerstra&#223;e </vcard:street-address>
-	</cal:location>
-	<cal:organizer>
-		<vcard:fn>Stadt Wien | Veterin&#228;ramt und Tierschutz</vcard:fn>
-		<vcard:tel>+43 1 4000-8060</vcard:tel>
-		<vcard:email>post@ma60.wien.gv.at</vcard:email>
-	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86529" />
-</item>
-
 	</channel>
 </rss>
