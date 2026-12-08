@@ -3520,6 +3520,38 @@
 "img": "/fundundvergabetiere/internet/Bild/Thumbnail/87170"
 },
 {
+"id": "64855",
+"t": "Hund",
+"k": "Hunde",
+"d": "2026-12-06",
+"s": "männlich",
+"f": "",
+"o": "10., Ada-Christen-Gasse",
+"b": 10,
+"j": "2026",
+"mx": "Mischling",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87172"
+},
+{
+"id": "64856",
+"t": "Hund",
+"k": "Hunde",
+"d": "2026-12-06",
+"s": "weiblich",
+"f": "braun schwarz mit weiß",
+"o": "10., Ada-Christen-Gasse",
+"b": 10,
+"j": "2026",
+"mx": "Mischling",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87171"
+},
+{
 "id": "64858",
 "t": "Siam",
 "k": "Katzen",
@@ -3554,5 +3586,21 @@
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
 "img": "/fundundvergabetiere/internet/Bild/Thumbnail/87175"
+},
+{
+"id": "64862",
+"t": "Landschildkröte",
+"k": "Andere Tiere",
+"d": "2026-12-07",
+"s": "männlich",
+"f": "arttypisch",
+"o": "18., Aumannplatz",
+"b": 18,
+"j": "",
+"mx": "",
+"org": "Stadt Wien | Veterinäramt und Tierschutz",
+"tel": "+43 1 4000-8060",
+"mail": "post@ma60.wien.gv.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87177"
 }
 ]
