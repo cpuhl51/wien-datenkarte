@@ -3381,7 +3381,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87152"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87152",
+"xy": [
+16.43366,
+48.21644
+]
 },
 {
 "id": "64841",
@@ -3573,7 +3577,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87170"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87170",
+"xy": [
+16.45483,
+48.22469
+]
 },
 {
 "id": "64855",
@@ -3674,5 +3682,69 @@
 16.33587,
 48.22845
 ]
+},
+{
+"id": "64865",
+"t": "Yorkshire Terrier",
+"k": "Hunde",
+"d": "2026-12-07",
+"s": "weiblich",
+"f": "rassetypisch",
+"o": "17., Elterleinplatz",
+"b": 17,
+"j": "",
+"mx": "",
+"org": "Stadt Wien | Veterinäramt und Tierschutz",
+"tel": "+43 1 4000-8060",
+"mail": "post@ma60.wien.gv.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87181"
+},
+{
+"id": "64866",
+"t": "Malteser",
+"k": "Hunde",
+"d": "2026-12-07",
+"s": "männlich",
+"f": "weiß",
+"o": "03., Landstraßer Hauptstraße",
+"b": 3,
+"j": "2023",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87179"
+},
+{
+"id": "64872",
+"t": "Britisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-08",
+"s": "weiblich",
+"f": "grau",
+"o": "21., Babitschgasse",
+"b": 21,
+"j": "2023",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87184"
+},
+{
+"id": "64874",
+"t": "Zuchttaube",
+"k": "Andere Tiere",
+"d": "2026-12-09",
+"s": "unbekannt",
+"f": "weiß-grau",
+"o": "12., Marschallplatz",
+"b": 12,
+"j": "",
+"mx": "",
+"org": "Stadt Wien | Veterinäramt und Tierschutz",
+"tel": "+43 1 4000-8060",
+"mail": "post@ma60.wien.gv.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87185"
 }
 ]
