@@ -3766,5 +3766,53 @@
 16.30404,
 48.16483
 ]
+},
+{
+"id": "64877",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-09",
+"s": "weiblich",
+"f": "schildpatt",
+"o": "11., Rinnböckstraße",
+"b": 11,
+"j": "2026",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87186"
+},
+{
+"id": "64881",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-09",
+"s": "weiblich",
+"f": "Grau",
+"o": "20., Salzachstraße",
+"b": 20,
+"j": "2016",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87196"
+},
+{
+"id": "64883",
+"t": "Halsbandsittich",
+"k": "Andere Tiere",
+"d": "2026-12-10",
+"s": "unbekannt",
+"f": "grün",
+"o": "19., Greiner Gasse",
+"b": 19,
+"j": "",
+"mx": "",
+"org": "Stadt Wien | Veterinäramt und Tierschutz",
+"tel": "+43 1 4000-8060",
+"mail": "post@ma60.wien.gv.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87197"
 }
 ]
