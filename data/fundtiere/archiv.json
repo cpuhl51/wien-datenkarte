@@ -3421,7 +3421,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87153"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87153",
+"xy": [
+16.50176,
+48.25581
+]
 },
 {
 "id": "64843",
@@ -3729,7 +3733,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87184"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87184",
+"xy": [
+16.40489,
+48.28473
+]
 },
 {
 "id": "64874",
@@ -3777,7 +3785,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87196"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87196",
+"xy": [
+16.3879,
+48.23479
+]
 },
 {
 "id": "64883",
@@ -3825,7 +3837,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87204"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87204",
+"xy": [
+16.31976,
+48.19797
+]
 },
 {
 "id": "64892",
@@ -3841,7 +3857,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87203"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87203",
+"xy": [
+16.31976,
+48.19797
+]
 },
 {
 "id": "64894",
