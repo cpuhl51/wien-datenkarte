@@ -3701,7 +3701,11 @@
 "org": "Stadt Wien | Veterinäramt und Tierschutz",
 "tel": "+43 1 4000-8060",
 "mail": "post@ma60.wien.gv.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87181"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87181",
+"xy": [
+16.33184,
+48.21825
+]
 },
 {
 "id": "64866",
@@ -3717,7 +3721,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87179"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87179",
+"xy": [
+16.39192,
+48.1962
+]
 },
 {
 "id": "64872",
@@ -3753,7 +3761,11 @@
 "org": "Stadt Wien | Veterinäramt und Tierschutz",
 "tel": "+43 1 4000-8060",
 "mail": "post@ma60.wien.gv.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87185"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87185",
+"xy": [
+16.30404,
+48.16483
+]
 },
 {
 "id": "64877",
@@ -3769,7 +3781,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87186"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87186",
+"xy": [
+16.40918,
+48.18134
+]
 },
 {
 "id": "64881",
@@ -3805,7 +3821,11 @@
 "org": "Stadt Wien | Veterinäramt und Tierschutz",
 "tel": "+43 1 4000-8060",
 "mail": "post@ma60.wien.gv.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87197"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87197",
+"xy": [
+16.36554,
+48.25732
+]
 },
 {
 "id": "64885",
@@ -3821,7 +3841,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87200"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87200",
+"xy": [
+16.40799,
+48.22698
+]
 },
 {
 "id": "64891",
@@ -3877,6 +3901,10 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87222"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87222",
+"xy": [
+16.39373,
+48.15512
+]
 }
 ]
