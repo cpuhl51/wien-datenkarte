@@ -4026,5 +4026,37 @@
 16.32995,
 48.20954
 ]
+},
+{
+"id": "64924",
+"t": "Bartagame",
+"k": "Andere Tiere",
+"d": "2026-12-15",
+"s": "unbekannt",
+"f": "rot/beige",
+"o": "07., Neubaugasse",
+"b": 7,
+"j": "",
+"mx": "",
+"org": "Zoo Forchtenstein, 1140 Wien",
+"tel": "0676/95 33 256 v. Montag - Freitag 10-14 Uhr (ausgenommen Feiertage)",
+"mail": "reptilienzooforchtenstein@gmail.com",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87258"
+},
+{
+"id": "64925",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-15",
+"s": "weiblich",
+"f": "grau getigert",
+"o": "16., Grundsteingasse",
+"b": 16,
+"j": "",
+"mx": "",
+"org": "Stadt Wien | Veterinäramt und Tierschutz",
+"tel": "+43 1 4000-8060",
+"mail": "post@ma60.wien.gv.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87257"
 }
 ]
