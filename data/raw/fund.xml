@@ -51,6 +51,26 @@
 </item>
 
 <item>
+	<title>Britisch Kurzhaar</title>
+	<description>02_Katzen</description>
+	<guid isPermaLink="false">64927</guid>
+	<dc:date>2026-12-15</dc:date>
+	<vie:geburtsjahr>2022</vie:geburtsjahr>
+	<vie:geschlecht>m&#228;nnlich</vie:geschlecht>
+	<vie:farbe>grau/wei&#223;</vie:farbe>
+	<vie:mischling></vie:mischling>
+	<cal:location>
+		<vcard:street-address>13., Spohrstra&#223;e</vcard:street-address>
+	</cal:location>
+	<cal:organizer>
+		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
+		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
+		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
+	</cal:organizer>
+		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87259" />
+</item>
+
+<item>
 	<title>Europ&#228;isch Kurzhaar</title>
 	<description>02_Katzen</description>
 	<guid isPermaLink="false">64907</guid>
@@ -715,7 +735,7 @@
 	<description>01_Hunde</description>
 	<guid isPermaLink="false">64801</guid>
 	<dc:date>2026-11-29</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
+	<vie:geburtsjahr>2024</vie:geburtsjahr>
 	<vie:geschlecht>m&#228;nnlich</vie:geschlecht>
 	<vie:farbe>wei&#223; mit braun</vie:farbe>
 	<vie:mischling>Mischling</vie:mischling>
@@ -1348,26 +1368,6 @@
 		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
 	</cal:organizer>
 		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86852" />
-</item>
-
-<item>
-	<title>Europ&#228;isch Kurzhaar</title>
-	<description>02_Katzen</description>
-	<guid isPermaLink="false">64660</guid>
-	<dc:date>2026-11-15</dc:date>
-	<vie:geburtsjahr>2025</vie:geburtsjahr>
-	<vie:geschlecht>weiblich</vie:geschlecht>
-	<vie:farbe>tricolor</vie:farbe>
-	<vie:mischling></vie:mischling>
-	<cal:location>
-		<vcard:street-address>20., Schottenaustra&#223;e</vcard:street-address>
-	</cal:location>
-	<cal:organizer>
-		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
-		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
-		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
-	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86844" />
 </item>
 
 <item>
