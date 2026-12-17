@@ -4041,7 +4041,11 @@
 "org": "Zoo Forchtenstein, 1140 Wien",
 "tel": "0676/95 33 256 v. Montag - Freitag 10-14 Uhr (ausgenommen Feiertage)",
 "mail": "reptilienzooforchtenstein@gmail.com",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87258"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87258",
+"xy": [
+16.34954,
+48.20236
+]
 },
 {
 "id": "64925",
@@ -4057,7 +4061,11 @@
 "org": "Stadt Wien | Veterinäramt und Tierschutz",
 "tel": "+43 1 4000-8060",
 "mail": "post@ma60.wien.gv.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87257"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87257",
+"xy": [
+16.33474,
+48.21014
+]
 },
 {
 "id": "64927",
@@ -4073,6 +4081,30 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87259"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87259",
+"xy": [
+16.28106,
+48.18326
+]
+},
+{
+"id": "64931",
+"t": "Katze",
+"k": "Katzen",
+"d": "2026-12-17",
+"s": "weiblich",
+"f": "weiß-braun getigert",
+"o": "12., Benyastraße",
+"b": 12,
+"j": "",
+"mx": "",
+"org": "Stadt Wien | Veterinäramt und Tierschutz",
+"tel": "+43 1 4000-8060",
+"mail": "post@ma60.wien.gv.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87304",
+"xy": [
+16.30007,
+48.15867
+]
 }
 ]
