@@ -4088,6 +4088,22 @@
 ]
 },
 {
+"id": "64928",
+"t": "Pit Bull Terrier",
+"k": "Hunde",
+"d": "2026-12-16",
+"s": "weiblich",
+"f": "schwarz/weiß",
+"o": "10., Gudrunstraße",
+"b": 10,
+"j": "2013",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": ""
+},
+{
 "id": "64931",
 "t": "Katze",
 "k": "Katzen",
@@ -4105,6 +4121,26 @@
 "xy": [
 16.30007,
 48.15867
+]
+},
+{
+"id": "64932",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-17",
+"s": "unbekannt",
+"f": "braun getigert",
+"o": "21., Freytaggasse",
+"b": 21,
+"j": "",
+"mx": "Mischling",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87309",
+"xy": [
+16.40172,
+48.25487
 ]
 }
 ]
