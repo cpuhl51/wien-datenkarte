@@ -1,6 +1,14 @@
 {
-  "version": "1.4.9",
+  "version": "1.4.10",
   "verlauf": [
+    {
+      "version": "1.4.10",
+      "datum": "2026-12-22",
+      "aenderungen": [
+        "Nächstes Öffi: Abfahrten auf der Karte sind im dunklen Farbschema gut lesbar (Schilder mit Hintergrund, hellere Linienfarben)",
+        "Stationsnamen und Abfahrten auf der Karte überdecken einander nicht mehr"
+      ]
+    },
     {
       "version": "1.4.9",
       "datum": "2026-12-03",
