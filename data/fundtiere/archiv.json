@@ -4101,7 +4101,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": ""
+"img": "",
+"xy": [
+16.37838,
+48.17765
+]
 },
 {
 "id": "64931",
@@ -4177,7 +4181,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87315"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87315",
+"xy": [
+16.34736,
+48.21016
+]
 },
 {
 "id": "64960",
@@ -4193,7 +4201,31 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87331"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87331",
+"xy": [
+16.38656,
+48.27759
+]
+},
+{
+"id": "64961",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-19",
+"s": "männlich",
+"f": "braun/schwarz getigert",
+"o": "11., Koblicekgasse",
+"b": 11,
+"j": "",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87349",
+"xy": [
+16.42994,
+48.17021
+]
 },
 {
 "id": "64962",
@@ -4209,7 +4241,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87341"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87341",
+"xy": [
+16.33956,
+48.18037
+]
 },
 {
 "id": "64964",
@@ -4225,7 +4261,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87342"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87342",
+"xy": [
+16.30758,
+48.20865
+]
 },
 {
 "id": "64965",
@@ -4241,6 +4281,90 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87343"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87343",
+"xy": [
+16.47305,
+48.26074
+]
+},
+{
+"id": "64971",
+"t": "Maine Coon",
+"k": "Katzen",
+"d": "2026-12-21",
+"s": "weiblich",
+"f": "braun getigert",
+"o": "19., Heiligenstädter Straße",
+"b": 19,
+"j": "",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87346",
+"xy": [
+16.35614,
+48.25854
+]
+},
+{
+"id": "64973",
+"t": "Farbmaus",
+"k": "Andere Tiere",
+"d": "2026-12-21",
+"s": "männlich",
+"f": "weiß",
+"o": "19., Guneschgasse",
+"b": 19,
+"j": "2026",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87348",
+"xy": [
+16.35451,
+48.23644
+]
+},
+{
+"id": "64974",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-21",
+"s": "unbekannt",
+"f": "grau/braun",
+"o": "21., Rudolf-Schön-Weg",
+"b": 21,
+"j": "",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87350",
+"xy": [
+16.39736,
+48.26214
+]
+},
+{
+"id": "64976",
+"t": "American Staffordshire Terrier",
+"k": "Hunde",
+"d": "2026-12-21",
+"s": "unbekannt",
+"f": "schwarz mit weiß",
+"o": "10., Neilreichgasse",
+"b": 10,
+"j": "",
+"mx": "Mischling",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87351",
+"xy": [
+16.35994,
+48.16386
+]
 }
 ]
