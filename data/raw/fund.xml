@@ -11,43 +11,83 @@
 		
 
 <item>
-	<title>American Staffordshire Terrier</title>
-	<description>01_Hunde</description>
-	<guid isPermaLink="false">64976</guid>
-	<dc:date>2026-12-21</dc:date>
+	<title>Halsbandsittich</title>
+	<description>03_Andere Tiere</description>
+	<guid isPermaLink="false">64985</guid>
+	<dc:date>2026-12-23</dc:date>
 	<vie:geburtsjahr></vie:geburtsjahr>
-	<vie:geschlecht>unbekannt</vie:geschlecht>
-	<vie:farbe>schwarz mit wei&#223;</vie:farbe>
-	<vie:mischling>Mischling</vie:mischling>
+	<vie:geschlecht>m&#228;nnlich</vie:geschlecht>
+	<vie:farbe>blau</vie:farbe>
+	<vie:mischling></vie:mischling>
 	<cal:location>
-		<vcard:street-address>10., Neilreichgasse</vcard:street-address>
+		<vcard:street-address>21., Wasserpark Floridsdorf</vcard:street-address>
 	</cal:location>
 	<cal:organizer>
-		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
-		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
-		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
+		<vcard:fn>Stadt Wien | Veterin&#228;ramt und Tierschutz</vcard:fn>
+		<vcard:tel>+43 1 4000-8060</vcard:tel>
+		<vcard:email>post@ma60.wien.gv.at</vcard:email>
 	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87351" />
+		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87366" />
 </item>
 
 <item>
 	<title>Europ&#228;isch Kurzhaar</title>
 	<description>02_Katzen</description>
-	<guid isPermaLink="false">64974</guid>
-	<dc:date>2026-12-21</dc:date>
+	<guid isPermaLink="false">64981</guid>
+	<dc:date>2026-12-22</dc:date>
 	<vie:geburtsjahr></vie:geburtsjahr>
 	<vie:geschlecht>unbekannt</vie:geschlecht>
-	<vie:farbe>grau/braun</vie:farbe>
+	<vie:farbe>braun getigert </vie:farbe>
 	<vie:mischling></vie:mischling>
 	<cal:location>
-		<vcard:street-address>21., Rudolf-Sch&#246;n-Weg</vcard:street-address>
+		<vcard:street-address>21., Prager Stra&#223;e</vcard:street-address>
 	</cal:location>
 	<cal:organizer>
 		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
 		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
 		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
 	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87350" />
+		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87365" />
+</item>
+
+<item>
+	<title>Wellensittich</title>
+	<description>03_Andere Tiere</description>
+	<guid isPermaLink="false">64980</guid>
+	<dc:date>2026-12-22</dc:date>
+	<vie:geburtsjahr></vie:geburtsjahr>
+	<vie:geschlecht>unbekannt</vie:geschlecht>
+	<vie:farbe>gr&#252;n</vie:farbe>
+	<vie:mischling></vie:mischling>
+	<cal:location>
+		<vcard:street-address>10., Favoritenstra&#223;e</vcard:street-address>
+	</cal:location>
+	<cal:organizer>
+		<vcard:fn>Zoo Forchtenstein, 1140 Wien</vcard:fn>
+		<vcard:tel>0676/95 33 256 v. Montag - Freitag 10-14 Uhr (ausgenommen Feiertage)</vcard:tel>
+		<vcard:email>reptilienzooforchtenstein@gmail.com</vcard:email>
+	</cal:organizer>
+		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87364" />
+</item>
+
+<item>
+	<title>Europ&#228;isch Kurzhaar</title>
+	<description>02_Katzen</description>
+	<guid isPermaLink="false">64979</guid>
+	<dc:date>2026-12-22</dc:date>
+	<vie:geburtsjahr>2026</vie:geburtsjahr>
+	<vie:geschlecht>m&#228;nnlich</vie:geschlecht>
+	<vie:farbe>schwarz wei&#223;</vie:farbe>
+	<vie:mischling></vie:mischling>
+	<cal:location>
+		<vcard:street-address>05., Margareteng&#252;rtel</vcard:street-address>
+	</cal:location>
+	<cal:organizer>
+		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
+		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
+		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
+	</cal:organizer>
+		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87353" />
 </item>
 
 <item>
@@ -68,6 +108,26 @@
 		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
 	</cal:organizer>
 		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87346" />
+</item>
+
+<item>
+	<title>American Staffordshire Terrier</title>
+	<description>01_Hunde</description>
+	<guid isPermaLink="false">64976</guid>
+	<dc:date>2026-12-21</dc:date>
+	<vie:geburtsjahr>2025</vie:geburtsjahr>
+	<vie:geschlecht>m&#228;nnlich</vie:geschlecht>
+	<vie:farbe>schwarz mit wei&#223;</vie:farbe>
+	<vie:mischling>Mischling</vie:mischling>
+	<cal:location>
+		<vcard:street-address>10., Neilreichgasse</vcard:street-address>
+	</cal:location>
+	<cal:organizer>
+		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
+		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
+		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
+	</cal:organizer>
+		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87351" />
 </item>
 
 <item>
@@ -155,7 +215,7 @@
 	<description>02_Katzen</description>
 	<guid isPermaLink="false">64961</guid>
 	<dc:date>2026-12-19</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
+	<vie:geburtsjahr>2025</vie:geburtsjahr>
 	<vie:geschlecht>m&#228;nnlich</vie:geschlecht>
 	<vie:farbe>braun/schwarz getigert</vie:farbe>
 	<vie:mischling></vie:mischling>
@@ -267,6 +327,7 @@
 		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
 		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
 	</cal:organizer>
+		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87288" />
 </item>
 
 <item>
@@ -1070,26 +1131,6 @@
 </item>
 
 <item>
-	<title>Europ&#228;isch Kurzhaar</title>
-	<description>02_Katzen</description>
-	<guid isPermaLink="false">64765</guid>
-	<dc:date>2026-11-26</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
-	<vie:geschlecht>weiblich</vie:geschlecht>
-	<vie:farbe>braun getigert </vie:farbe>
-	<vie:mischling></vie:mischling>
-	<cal:location>
-		<vcard:street-address>05., Wiedner Hauptstra&#223;e</vcard:street-address>
-	</cal:location>
-	<cal:organizer>
-		<vcard:fn>Stadt Wien | Veterin&#228;ramt und Tierschutz</vcard:fn>
-		<vcard:tel>+43 1 4000-8060</vcard:tel>
-		<vcard:email>post@ma60.wien.gv.at</vcard:email>
-	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/87029" />
-</item>
-
-<item>
 	<title>Katze</title>
 	<description>02_Katzen</description>
 	<guid isPermaLink="false">64766</guid>
@@ -1347,46 +1388,6 @@
 		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
 	</cal:organizer>
 		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86977" />
-</item>
-
-<item>
-	<title>Europ&#228;isch Kurzhaar</title>
-	<description>02_Katzen</description>
-	<guid isPermaLink="false">64726</guid>
-	<dc:date>2026-11-22</dc:date>
-	<vie:geburtsjahr>2026</vie:geburtsjahr>
-	<vie:geschlecht>weiblich</vie:geschlecht>
-	<vie:farbe>Tricolor</vie:farbe>
-	<vie:mischling></vie:mischling>
-	<cal:location>
-		<vcard:street-address>12., Hermi-Hirsch-Weg</vcard:street-address>
-	</cal:location>
-	<cal:organizer>
-		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
-		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
-		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
-	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86972" />
-</item>
-
-<item>
-	<title>Langhaarkatze</title>
-	<description>02_Katzen</description>
-	<guid isPermaLink="false">64719</guid>
-	<dc:date>2026-11-22</dc:date>
-	<vie:geburtsjahr></vie:geburtsjahr>
-	<vie:geschlecht>weiblich</vie:geschlecht>
-	<vie:farbe>braun getigert</vie:farbe>
-	<vie:mischling></vie:mischling>
-	<cal:location>
-		<vcard:street-address>02., Engerthstra&#223;e</vcard:street-address>
-	</cal:location>
-	<cal:organizer>
-		<vcard:fn>TierQuarTier Wien,  1220 Wien, S&#252;&#223;enbrunner Stra&#223;e 101</vcard:fn>
-		<vcard:tel>+43 1 734 11 02 - 114</vcard:tel>
-		<vcard:email>tieraufnahme@tierquartier.at</vcard:email>
-	</cal:organizer>
-		<media:thumbnail url="/fundundvergabetiere/internet/Bild/Thumbnail/86970" />
 </item>
 
 <item>

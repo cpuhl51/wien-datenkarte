@@ -4366,5 +4366,73 @@
 16.35994,
 48.16386
 ]
+},
+{
+"id": "64979",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-22",
+"s": "männlich",
+"f": "schwarz weiß",
+"o": "05., Margaretengürtel",
+"b": 5,
+"j": "2026",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87353"
+},
+{
+"id": "64980",
+"t": "Wellensittich",
+"k": "Andere Tiere",
+"d": "2026-12-22",
+"s": "unbekannt",
+"f": "grün",
+"o": "10., Favoritenstraße",
+"b": 10,
+"j": "",
+"mx": "",
+"org": "Zoo Forchtenstein, 1140 Wien",
+"tel": "0676/95 33 256 v. Montag - Freitag 10-14 Uhr (ausgenommen Feiertage)",
+"mail": "reptilienzooforchtenstein@gmail.com",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87364"
+},
+{
+"id": "64981",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-22",
+"s": "unbekannt",
+"f": "braun getigert",
+"o": "21., Prager Straße",
+"b": 21,
+"j": "",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87365",
+"xy": [
+16.38656,
+48.27759
+]
+},
+{
+"id": "64985",
+"t": "Halsbandsittich",
+"k": "Andere Tiere",
+"d": "2026-12-23",
+"s": "männlich",
+"f": "blau",
+"o": "21., Wasserpark Floridsdorf",
+"b": 21,
+"j": "",
+"mx": "",
+"org": "Stadt Wien | Veterinäramt und Tierschutz",
+"tel": "+43 1 4000-8060",
+"mail": "post@ma60.wien.gv.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87366"
 }
 ]
