@@ -4381,7 +4381,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87353"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87353",
+"xy": [
+16.35549,
+48.184
+]
 },
 {
 "id": "64980",
@@ -4397,7 +4401,11 @@
 "org": "Zoo Forchtenstein, 1140 Wien",
 "tel": "0676/95 33 256 v. Montag - Freitag 10-14 Uhr (ausgenommen Feiertage)",
 "mail": "reptilienzooforchtenstein@gmail.com",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87364"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87364",
+"xy": [
+16.3753,
+48.17128
+]
 },
 {
 "id": "64981",
@@ -4433,6 +4441,10 @@
 "org": "Stadt Wien | Veterinäramt und Tierschutz",
 "tel": "+43 1 4000-8060",
 "mail": "post@ma60.wien.gv.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87366"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87366",
+"xy": [
+16.39492,
+48.25111
+]
 }
 ]
