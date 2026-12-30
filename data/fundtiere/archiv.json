@@ -4726,5 +4726,85 @@
 16.53407,
 48.21555
 ]
+},
+{
+"id": "65032",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-29",
+"s": "unbekannt",
+"f": "rot weiß",
+"o": "04., Große Neugasse",
+"b": 4,
+"j": "",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87435",
+"xy": [
+16.36459,
+48.19294
+]
+},
+{
+"id": "65034",
+"t": "Bengal",
+"k": "Katzen",
+"d": "2026-12-29",
+"s": "männlich",
+"f": "braun getigert",
+"o": "21., Pilzgasse",
+"b": 21,
+"j": "2022",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87437",
+"xy": [
+16.40679,
+48.25876
+]
+},
+{
+"id": "65038",
+"t": "Britisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-29",
+"s": "männlich",
+"f": "Grau",
+"o": "20., Hartlgasse",
+"b": 20,
+"j": "2024",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87438",
+"xy": [
+16.37329,
+48.23473
+]
+},
+{
+"id": "65040",
+"t": "Europäisch Kurzhaar",
+"k": "Katzen",
+"d": "2026-12-30",
+"s": "weiblich",
+"f": "tricolor",
+"o": "22., Stadlauer Straße",
+"b": 22,
+"j": "2026",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87440",
+"xy": [
+16.4562,
+48.22865
+]
 }
 ]
