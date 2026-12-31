@@ -4561,7 +4561,11 @@
 "org": "Zoo Forchtenstein, 1140 Wien",
 "tel": "0676/95 33 256 v. Montag - Freitag 10-14 Uhr (ausgenommen Feiertage)",
 "mail": "reptilienzooforchtenstein@gmail.com",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87413"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87413",
+"xy": [
+16.25729,
+48.15528
+]
 },
 {
 "id": "65008",
@@ -4797,6 +4801,26 @@
 "xy": [
 16.4562,
 48.22865
+]
+},
+{
+"id": "65041",
+"t": "Kaninchen",
+"k": "Andere Tiere",
+"d": "2026-12-30",
+"s": "weiblich",
+"f": "beige",
+"o": "22., Larwingasse",
+"b": 22,
+"j": "2026",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87445",
+"xy": [
+16.45174,
+48.24264
 ]
 }
 ]
