@@ -4806,5 +4806,25 @@
 16.4562,
 48.22865
 ]
+},
+{
+"id": "65041",
+"t": "Kaninchen",
+"k": "Andere Tiere",
+"d": "2026-12-30",
+"s": "weiblich",
+"f": "beige",
+"o": "22., Larwingasse",
+"b": 22,
+"j": "2026",
+"mx": "",
+"org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
+"tel": "+43 1 734 11 02 - 114",
+"mail": "tieraufnahme@tierquartier.at",
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87445",
+"xy": [
+16.45174,
+48.24264
+]
 }
 ]
