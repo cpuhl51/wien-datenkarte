@@ -4661,7 +4661,11 @@
 "org": "TierQuarTier Wien,  1220 Wien, Süßenbrunner Straße 101",
 "tel": "+43 1 734 11 02 - 114",
 "mail": "tieraufnahme@tierquartier.at",
-"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87423"
+"img": "/fundundvergabetiere/internet/Bild/Thumbnail/87423",
+"xy": [
+16.33581,
+48.2247
+]
 },
 {
 "id": "65029",
